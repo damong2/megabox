@@ -1,0 +1,101 @@
+/* 미디어 쿼리 */
+@media (max-width: 1300px) {
+  .container {
+    width: 100%;
+  }
+}
+@media (max-width: 1024px) {
+  .bM_left {
+    display: none;
+  }
+  .bM_right ul:nth-child(1) {
+    display: none;
+  }
+  .banner_menu {
+    justify-content: end;
+  }
+}
+@media (max-width: 960px) {
+  .swiper-wrapper {
+    height: 500px;
+  }
+  .slider h2 {
+    margin-top: 160px;
+    font-size: 37px;
+  }
+  .slider h2 em {
+    font-size: 34px;
+  }
+  .slider p {
+    font-size: 25px;
+    padding-top: 15px;
+  }
+  .slider h2::after {
+    width: 225px;
+    bottom: -15px;
+  }
+}
+@media (max-width: 768px) {
+}
+@media (max-width: 600px) {
+  .bM_right ul:nth-child(2) li.white a,
+  .bM_right ul:nth-child(2) li.purple a {
+    width: 70px;
+    font-size: 14px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 5px 10px;
+  }
+  .bM_right ul:nth-child(2) li.white a:hover,
+  .bM_right ul:nth-child(2) li.purple a:hover {
+    background-color: rgba(255, 255, 255, 0.6);
+    color: #000;
+  }
+  .bM_right ul:nth-child(2) li.white a {
+    margin-right: 5px;
+  }
+  .swiper-wrapper {
+    height: 400px;
+  }
+  .slider h2 {
+    margin-top: 140px;
+    font-size: 24px;
+  }
+  .slider h2 em {
+    font-size: 20px;
+  }
+  .slider p {
+    font-size: 14px;
+    margin-left: 10px;
+    padding-top: 25px;
+  }
+  .slider h2::after {
+    width: 150px;
+    bottom: -15px;
+  }
+}
+@media (max-width: 480px) {
+  .swiper-wrapper {
+    height: 200px;
+  }
+  .slider h2 {
+    margin-top: 50px;
+  }
+}
+@media (max-width: 320px) {
+}
+
+/* ************************** */
+/* 미디어 쿼리 */
+@media (max-width: 1300px) {
+}
+@media (max-width: 1024px) {
+}
+@media (max-width: 768px) {
+}
+@media (max-width: 600px) {
+}
+@media (max-width: 480px) {
+}
+@media (max-width: 320px) {
+}

@@ -1,0 +1,14 @@
+/* skip 메뉴 - 웹접근성 */
+
+/* 가운데 영역 */
+.container {
+  width: 1280px;
+  margin: 0 auto;
+  /* background: #afafaf8c; */
+  position: relative;
+}
+
+/* row 영역 */
+.row {
+  padding: 0 16px;
+}

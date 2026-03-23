@@ -1,0 +1,92 @@
+/* header 영역 */
+.head {
+  display: flex;
+  justify-content: space-between;
+}
+.head h1 {
+}
+.head h1 em {
+  display: inline-block;
+  padding: 13px 8px 5px 0;
+}
+.head h1 em img {
+  width: 155px;
+}
+.head h1 strong {
+  display: inline-block;
+  position: absolute;
+  left: 180px;
+  top: 23px;
+}
+.head h1 strong img {
+  width: 126px;
+}
+.head .nav {
+}
+.nav ul {
+  display: flex;
+  border-left: 1px solid #666;
+}
+.nav ul li {
+  width: 103px;
+  border-right: 1px solid #666;
+  text-align: center;
+}
+.nav ul li a {
+  tab-size: 17px;
+  font-weight: 700;
+  display: block;
+  padding: 19px 10px;
+  transition: all 0.5s;
+}
+.nav ul li a:hover {
+  background: #3a1b6a;
+  color: #fff;
+}
+
+/* 미디어 쿼리 */
+@media (max-width: 1300px) {
+  .container {
+    width: 100%;
+  }
+  #header .row {
+    padding-right: 0;
+  }
+  #header .nav ul li {
+    width: 93px;
+  }
+  #header .nav ul li a {
+    font-size: 15px;
+    padding: 17px 10px;
+  }
+  .head h1 em {
+    padding: 13px 8px 5px 0;
+  }
+}
+@media (max-width: 1024px) {
+  .nav {
+    display: none;
+  }
+  .head {
+    justify-content: center;
+  }
+  .head h1 strong {
+    left: 24px;
+    top: 35%;
+  }
+  .head h1 em {
+    padding: 15px 0 10px 0;
+  }
+}
+@media (max-width: 768px) {
+  .head {
+    justify-content: start;
+  }
+  .head h1 strong {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+}
+@media (max-width: 320px) {
+}

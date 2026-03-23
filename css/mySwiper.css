@@ -1,0 +1,20 @@
+/* 스와이퍼 색 수정 */
+
+.hero .swiper-button-prev,
+.hero .swiper-button-next {
+  color: #ffffff;
+}
+.hero .swiper-pagination-bullet-active {
+  background: #ffffff;
+}
+
+.hero .swiper-pagination-bullet {
+  --swiper-pagination-bullet-size: 15px;
+  --swiper-pagination-bullet-size: 15px;
+}
+.hero .swiper-horizontal > .hero .swiper-pagination-bullets,
+.hero .swiper-pagination-bullets.swiper-pagination-horizontal,
+.hero .swiper-pagination-custom,
+.hero .swiper-pagination-fraction {
+  bottom: 14px;
+}
